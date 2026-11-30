@@ -67,7 +67,7 @@ palantir = "2.96.0"
 
 # Quality tool Gradle plugins — resolved by the build-logic included build, never by push2u
 # modules themselves.
-spotbugsPlugin = "6.5.13"
+spotbugsPlugin = "6.5.15"
 errorpronePlugin = "5.2.0"
 spotlessPlugin = "8.11.0"
 
